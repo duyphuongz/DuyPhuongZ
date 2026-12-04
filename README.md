@@ -10,7 +10,7 @@
 
 ###
 
-<p data-importer="text" align="left">Hi, I’m @DuyPhuongZ<br>- 🎓 Final-year Software Engineering student at FPT University, Ho Chi Minh City (graduating 04/2027)<br>- 💼 Former Java Developer Intern at FPT Software, working on ERP systems for Japanese clients<br>- 🦋 Currently building <a href="https://github.com/duyphuongz/butterflynomics">Butterflynomics</a>, an evidence-backed policy impact analyzer (Java 21, Spring Boot 4, React)<br>- 💳 I enjoy the parts of a system that must stay correct: payments, ledgers, locking, tests<br>- 🌏 I’m interested in tech and travelling<br>- Pronouns: He/him<br>- Fun fact: Darling in the Franxx is my favourite anime.</p>
+<p data-importer="text" align="left">Hi, I’m @DuyPhuongZ<br>- Final-year Software Engineering student at FPT University, Ho Chi Minh City (graduating 04/2027)<br>- Former Java Developer Intern at FPT Software, working on ERP systems for Japanese clients<br>- Currently building <a href="https://github.com/duyphuongz/butterflynomics">Butterflynomics</a>, an evidence-backed policy impact analyzer (Java 21, Spring Boot 4, React)<br>- I enjoy the parts of a system that must stay correct: payments, ledgers, locking, tests<br>- I’m interested in tech and travelling<br>- Pronouns: He/him<br>- Fun fact: Darling in the Franxx is my favourite anime.</p>
 
 ###
 
