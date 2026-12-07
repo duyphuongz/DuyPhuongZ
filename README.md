@@ -2,7 +2,7 @@
 
 ###
 
-<p data-importer="text" align="center">Backend Developer & Book Lover</p>
+<p data-importer="text" align="center">FullStack Developer & Book Lover</p>
 
 ###
 
